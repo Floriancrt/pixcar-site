@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /garages/
+
+Sitemap: https://pixcar.fr/sitemap.xml
